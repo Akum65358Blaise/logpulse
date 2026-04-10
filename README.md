@@ -4,6 +4,11 @@
 
 *Author: **Akum Blaise Acha** — Senior DevOps & Platform Engineer.*
 
+| Doc | Purpose |
+|-----|---------|
+| [ARCHITECTURE.md](./ARCHITECTURE.md) | System design, parsing flow, time semantics, extension points |
+| [CONTRIBUTING.md](./CONTRIBUTING.md) | Local dev, tests, PRs, release notes for contributors |
+
 ```bash
 npm install -g zotrace
 # or
