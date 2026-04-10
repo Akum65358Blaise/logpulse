@@ -6,6 +6,7 @@
 
 | Doc | Purpose |
 |-----|---------|
+| [HOW_TO_USE.md](./HOW_TO_USE.md) | Problem, solution, value, and how devs & DevOps use zotrace (long-form guide) |
 | [ARCHITECTURE.md](./ARCHITECTURE.md) | System design, parsing flow, time semantics, extension points |
 | [CONTRIBUTING.md](./CONTRIBUTING.md) | Local dev, tests, PRs, release notes for contributors |
 
@@ -88,6 +89,10 @@ npm test
 npm run lint
 node dist/cli/index.js analyze examples/sample.log
 ```
+
+### Next.js demo (npm install zotrace)
+
+See **[examples/nextjs-devops-demo](./examples/nextjs-devops-demo)** — a small app that depends on **`zotrace` from npm** and simulates analyze, report, watch, and programmatic usage.
 
 ### Demo assets (GIFs)
 
