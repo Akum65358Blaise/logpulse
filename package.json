@@ -1,0 +1,76 @@
+{
+  "name": "zotrace",
+  "version": "0.1.0",
+  "description": "Lightweight structured log analyzer for Node.js — stream JSON logs and get real-time RPS, error rates, latency percentiles, and HTML reports.",
+  "keywords": [
+    "logs",
+    "logging",
+    "json",
+    "analytics",
+    "cli",
+    "docker",
+    "pino",
+    "winston",
+    "morgan",
+    "observability",
+    "devops"
+  ],
+  "license": "MIT",
+  "author": "Akum Blaise Acha (https://github.com/Akum65358Blaise)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Akum65358Blaise/logpulse.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Akum65358Blaise/logpulse/issues"
+  },
+  "homepage": "https://github.com/Akum65358Blaise/logpulse#readme",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "bin": {
+    "zotrace": "./dist/cli/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.18.0"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "clean": "rm -rf dist",
+    "prepublishOnly": "npm run clean && npm run build && npm test",
+    "dev": "tsc -p tsconfig.build.json --watch",
+    "start": "node dist/cli/index.js",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "eslint src",
+    "typecheck": "tsc --noEmit -p tsconfig.json"
+  },
+  "dependencies": {
+    "commander": "^12.1.0",
+    "glob": "^10.4.5",
+    "ink": "^5.0.1",
+    "react": "^18.3.1"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.15.0",
+    "@types/node": "^22.10.1",
+    "@types/react": "^18.3.12",
+    "@typescript-eslint/eslint-plugin": "^8.16.0",
+    "@typescript-eslint/parser": "^8.16.0",
+    "eslint": "^9.15.0",
+    "typescript": "^5.7.2",
+    "typescript-eslint": "^8.16.0",
+    "vitest": "^2.1.6"
+  }
+}
