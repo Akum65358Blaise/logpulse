@@ -1,6 +1,6 @@
 {
   "name": "zotrace",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "Lightweight structured log analyzer for Node.js — stream JSON logs and get real-time RPS, error rates, latency percentiles, and HTML reports.",
   "keywords": [
     "logs",
